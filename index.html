@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanvi Ramani | Python Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth;transition:background .3s,color .3s}
+
+/* GREY LIGHT THEME (DEFAULT) */
+body{
+  --bg: linear-gradient(135deg,#e5e7eb,#f3f4f6);
+  --card:#ffffff;
+  --text:#111827;
+  --sub:#4b5563;
+  --primary:#374151;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* BLACK / GREY DARK THEME */
+body.dark{
+  --bg: linear-gradient(135deg,#000000,#111827);
+  --card:#020617;
+  --text:#e5e7eb;
+  --sub:#9ca3af;
+  --primary:#6b7280;
+}
+
+body.dark{
+  --bg: linear-gradient(135deg,#020617,#0f172a);
+  --card:#020617;
+  --text:#e2e8f0;
+  --sub:#94a3b8;
+  --primary:#38bdf8;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 8%;
+  background:var(--card);
+  box-shadow:0 4px 20px rgba(0,0,0,.05);
+  position:sticky;
+  top:0;
+}
+
+nav h1{color:var(--primary)}
+nav ul{display:flex;gap:25px;list-style:none}
+nav a{text-decoration:none;color:var(--text);font-weight:500}
+nav a:hover{color:var(--primary)}
+
+.theme-btn{
+  border:none;
+  padding:10px 18px;
+  border-radius:10px;
+  background:var(--primary);
+  color:white;
+  cursor:pointer;
+}
+
+.hero{
+  height:92vh;
+  display:flex;
+  align-items:center;
+  padding:0 8%;
+}
+
+.hero h2{color:var(--primary)}
+.hero h1{font-size:56px;margin:10px 0}
+.hero p{max-width:520px;color:var(--sub);margin-bottom:30px}
+
+.btn{
+  padding:14px 30px;
+  border:none;
+  background:var(--primary);
+  color:white;
+  border-radius:12px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.section{padding:90px 8%;}
+.section h2{text-align:center;margin-bottom:50px;font-size:38px;color:var(--primary)}
+
+.about{max-width:850px;margin:auto;text-align:center;font-size:18px;line-height:1.8;color:var(--sub)}
+
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.skill{
+  background:var(--card);
+  padding:22px;
+  border-radius:16px;
+  box-shadow:0 8px 25px rgba(0,0,0,.06);
+  transform-style:preserve-3d;
+}
+
+.bar{height:10px;background:#e2e8f0;border-radius:10px;margin-top:10px;overflow:hidden}
+
+body.dark .bar{background:#1e293b}
+
+.progress{
+  height:100%;
+  width:0;
+  background:linear-gradient(90deg,#111827,#6b7280);
+  border-radius:10px;
+  animation:load 2s forwards;
+}
+
+.progress.python{width:90%}
+.progress.django{width:85%}
+.progress.html{width:85%}
+.progress.mysql{width:80%}
+.progress.tools{width:85%}
+
+@keyframes load{from{width:0}}
+
+.projects{border-radius:40px}
+
+.project-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.project-card{
+  background:var(--card);
+  padding:28px;
+  border-radius:20px;
+  transform-style:preserve-3d;
+  box-shadow:0 10px 35px rgba(0,0,0,.07);
+}
+
+.project-card h3{color:var(--primary);margin-bottom:10px}
+.project-card p{color:var(--sub)}
+
+.contact{text-align:center}
+.contact p{margin:10px 0;color:var(--sub)}
+
+footer{text-align:center;padding:25px;background:var(--card);margin-top:40px}
+
+</style>
+</head>
+<body>
+
+<nav>
+  <h1>Tanvi Ramani</h1>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <!-- THEME TOGGLE -->
+  
+</nav>
+
+<section class="hero">
+  <div>
+    <h2>Hello, I'm</h2>
+    <h1>Tanvi Ramani</h1>
+    <p>Python Developer with 7 months of internship experience at Way To Web Pvt. Ltd., skilled in Python, Django, and backend development.</p>
+
+    <a href="Python Developer Tanvi.pdf" download>
+      <button class="btn">Download Resume</button>
+    </a>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <h2>About Me</h2>
+  <div class="about">
+    BCA graduate from Silver Oak University with strong programming fundamentals. Built dynamic Django applications and strengthened Python skills through real-world projects.
+  </div>
+</section>
+
+<section class="section" id="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill">Python<div class="bar"><div class="progress python"></div></div></div>
+    <div class="skill">Django<div class="bar"><div class="progress django"></div></div></div>
+    <div class="skill">HTML / CSS<div class="bar"><div class="progress html"></div></div></div>
+    <div class="skill">MySQL<div class="bar"><div class="progress mysql"></div></div></div>
+    <div class="skill">VS Code<div class="bar"><div class="progress tools"></div></div></div>
+  </div>
+</section>
+
+<section class="section projects" id="projects">
+  <h2>Projects</h2>
+  <div class="project-grid">
+
+    <div class="project-card">
+      <h3>Hotel Management System</h3>
+      <p>Django-based hotel booking system featuring room reservations, customer records, authentication, and admin dashboard.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Gym Management System</h3>
+      <p>Web application to manage memberships, trainers, attendance, and payment tracking.</p>
+    </div>
+
+    
+
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <h2>Contact</h2>
+  <p>Email: tanviramani150@gmail.com</p>
+  <p>Phone: 635-199-1009</p>
+  <p>Ahmedabad, India</p>
+</section>
+
+<footer>
+  © 2026 Tanvi Ramani | Python Developer
+</footer>
+
+<script>
+
+
+// Mouse tilt effect
+const cards = document.querySelectorAll('.project-card, .skill');
+
+cards.forEach(card=>{
+  card.addEventListener('mousemove', e=>{
+    const rect = card.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+    const centerX = rect.width/2;
+    const centerY = rect.height/2;
+    const rotateX = (y-centerY)/14;
+    const rotateY = (centerX-x)/14;
+    card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.04)`;
+  });
+
+  card.addEventListener('mouseleave', ()=>{
+    card.style.transform = 'rotateX(0) rotateY(0) scale(1)';
+  });
+});
+</script>
+
+</body>
+</html>
